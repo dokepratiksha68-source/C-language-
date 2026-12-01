@@ -15,7 +15,3 @@ scanf("%f", &height);
 area(base, height);
 return 0;
 }
-Output
-Enter base: 12
-Enter height: 8
-Area of triangle = 48.00
