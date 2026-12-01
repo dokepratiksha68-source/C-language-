@@ -14,7 +14,3 @@ int main()
 area();
 return 0;
 }
-Output
-Enter base: 10
-Enter height: 5
-Area of triangle = 25.00
