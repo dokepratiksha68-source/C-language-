@@ -17,7 +17,3 @@ result = area(base, height);
 printf("Area of triangle = %.2f\n", result);
 return 0;
 }
-Output
-Enter base: 20
-Enter height: 10
-Area of triangle = 100.00
