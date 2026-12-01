@@ -40,29 +40,3 @@ charArray[i], (void *)&charArray[i]);
 }
 return 0;
 }
-Output
-Enter 3 integer elements:
-10
-20
-30
-Enter 3 float elements:
-1.5
-2.5
-3.5
-Enter 3 character elements:
-A
-B
-C
-Integer Array:
-Value = 10, Address = 0x7ffd1230
-Value = 20, Address = 0x7ffd1234
-Value = 30, Address = 0x7ffd1238
-Float Array:
-Value = 1.50, Address = 0x7ffd1240
-Value = 2.50, Address = 0x7ffd1244
-Value = 3.50, Address = 0x7ffd1248
-Character Array:
-Value = A, Address = 0x7ffd1250
-Value = B, Address = 0x7ffd1251
-Value = C, Address = 0x7ffd1252
-Note: Memory addresses will be different each time the program is executed.
